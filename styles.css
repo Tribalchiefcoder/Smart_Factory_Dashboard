@@ -418,120 +418,6 @@ body {
     }
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-    .nav-menu {
-        flex-direction: column;
-        gap: 1rem;
-    }
-
-    .nav-link {
-        margin-left: 0;
-    }
-
-    .hero-title {
-        font-size: 2rem;
-    }
-
-    .section-title {
-        font-size: 2rem;
-    }
-
-    .equipment-grid,
-    .monitoring-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .container {
-        padding: 0 10px;
-    }
-
-    .control-card,
-    .monitor-card {
-        padding: 1.5rem;
-    }
-
-    .hero-desc {
-        font-size: 1rem;
-        padding: 0 1rem;
-    }
-
-    /* Enhanced centering for mobile in hero */
-    .hero-content {
-        padding: 0 1rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero-title {
-        font-size: 1.5rem;
-    }
-
-    .control-card,
-    .monitor-card {
-        padding: 1rem;
-    }
-
-    .icon {
-        font-size: 2rem;
-    }
-
-    .section-title {
-        font-size: 1.8rem;
-        margin-bottom: 2rem;
-    }
-
-    .cta-button,
-    .power-off-btn,
-    .contact-form button {
-        padding: 0.8rem 1.5rem;
-        font-size: 1rem;
-    }
-
-    .nav-container {
-        flex-direction: column;
-        gap: 1rem;
-    }
-
-    .nav-logo {
-        font-size: 1.2rem;
-    }
-
-    .about-content p,
-    .hero-desc {
-        font-size: 1rem;
-        padding: 0 0.5rem;
-    }
-
-    .contact-form {
-        padding: 0 0.5rem;
-    }
-
-    #toastContainer {
-        top: 10px;
-        right: 10px;
-        left: 10px;
-    }
-
-    .toast {
-        padding: 0.8rem 1rem;
-        font-size: 0.9rem;
-    }
-
-    /* Mobile-specific hero centering */
-    .hero-content {
-        padding: 0 0.5rem;
-    }
-
-    .hero-title {
-        margin-bottom: 0.8rem;
-    }
-
-    .hero-desc {
-        margin-bottom: 1.5rem;
-    }
-}
-
 /* Smooth Scrolling for All Links */
 html {
     scroll-behavior: smooth;
@@ -580,3 +466,67 @@ body.auth-locked > :not(#loginScreen) { display: none !important; }
 .logout-button { margin-left: 1.5rem; padding: .45rem .9rem; border: 1px solid rgba(255,255,255,.65); border-radius: 20px; background: transparent; color: #fff; cursor: pointer; }
 .logout-button:hover { background: rgba(255,255,255,.15); }
 @media (max-width: 480px) { .login-panel { padding: 1.7rem 1.3rem; } }
+
+
+/* Responsive layout: tablets and smartphones */
+@media (max-width: 768px) {
+    .container { padding: 0 16px; }
+    .navbar { padding: .65rem 0; }
+    .nav-container { flex-wrap: wrap; justify-content: center; gap: .4rem 1rem; padding: 0 12px; }
+    .nav-logo { font-size: 1.25rem; justify-content: center; }
+    .nav-logo i { font-size: 1.5rem; }
+    .nav-menu { flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 .65rem; max-width: 100%; }
+    .nav-link { display: inline-flex; align-items: center; min-height: 44px; margin: 0; font-size: .9rem; }
+    .logout-button { margin: 0; min-height: 44px; }
+    section { scroll-margin-top: 150px; }
+    .hero { height: auto; min-height: 75vh; min-height: 75svh; padding: 3rem 0; }
+    .hero-content { height: auto; padding: 0 1rem; }
+    .hero-title { font-size: clamp(1.65rem, 5vw, 2.5rem); line-height: 1.25; overflow-wrap: anywhere; }
+    .hero-desc { font-size: 1rem; margin-bottom: 1.5rem; }
+    .section-title { font-size: clamp(1.5rem, 4vw, 2rem); margin-bottom: 1.5rem; line-height: 1.3; }
+    .dashboard, .about, .contact { padding: 3rem 0; }
+    .equipment-grid, .monitoring-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 1.5rem; }
+    .control-card, .monitor-card, .sensor-card { min-width: 0; padding: 1.1rem .65rem; overflow-wrap: anywhere; }
+    .control-card h3, .monitor-card h3, .sensor-card h3 { font-size: 1rem; line-height: 1.35; }
+    .icon { font-size: 2rem; margin-bottom: .65rem; }
+    .monitor-value { font-size: clamp(1.15rem, 4.5vw, 1.75rem); }
+    .toggle-switch { width: 64px; height: 44px; margin-top: .65rem; }
+    .toggle-slider { border-radius: 24px; }
+    .toggle-slider:before { width: 32px; height: 32px; left: 6px; bottom: 6px; }
+    .toggle-input:checked + .toggle-slider:before { transform: translateX(20px); }
+    .sensor-card { margin: 1.25rem 0; }
+    .power-off-btn { width: 100%; max-width: 420px; margin: 1.5rem auto; }
+    .cta-button, .power-off-btn, .contact-form button { min-height: 44px; padding: .85rem 1.4rem; font-size: 1rem; }
+    .about-content p { font-size: 1rem; }
+    #about h2, #contact h2 { color: #fff; }
+    .contact-form { width: 100%; }
+    .contact-form input, .contact-form textarea, .login-form input { font-size: 16px; }
+    .contact-form button { width: 100%; }
+    img, video, canvas { max-width: 100%; }
+    #toastContainer { top: 12px; right: 12px; left: 12px; pointer-events: none; }
+    .toast { padding: .85rem 1rem; font-size: .9rem; overflow-wrap: anywhere; pointer-events: auto; }
+    body.auth-locked { overflow-y: auto; }
+    .login-screen { min-height: 100vh; min-height: 100dvh; padding: 1.25rem 1rem; }
+    .login-panel { padding: 1.5rem 1.25rem; min-width: 0; }
+    .login-panel h1 { font-size: 1.5rem; }
+    .demo-credentials { overflow-wrap: anywhere; }
+    .password-toggle { min-width: 44px; min-height: 44px; right: .25rem; }
+}
+@media (max-width: 360px) {
+    .container { padding: 0 12px; }
+    .equipment-grid, .monitoring-grid { gap: 8px; }
+    .nav-link { font-size: .8rem; }
+    .nav-menu { gap: 0 .4rem; }
+    .control-card, .monitor-card { padding: .9rem .45rem; }
+}
+@media (max-width: 300px) {
+    .equipment-grid, .monitoring-grid { grid-template-columns: 1fr; }
+}
+@media (hover: none) {
+    .control-card:hover, .cta-button:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .hero-title, .hero-desc, .cta-button, .about-content, .toast { animation: none; }
+    .alarm-icon { animation: none; }
+}
